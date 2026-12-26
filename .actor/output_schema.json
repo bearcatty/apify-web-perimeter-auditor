@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "OWASP 2025 HTTP Security & AI Perimeter Audit Dataset",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Per-URL Security Grades & Findings",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

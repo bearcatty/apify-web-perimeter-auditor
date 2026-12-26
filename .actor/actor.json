@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "web-perimeter-auditor",
+  "title": "Bulk OWASP 2025 HTTP Security & AI Perimeter Auditor",
+  "description": "Zero-Playwright, zero-proxy passive HTTP security & AI crawler perimeter auditor for 1 to 500 URLs. Checks HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy, non-destructive /.git/HEAD exposure, robots.txt AI crawler rules, llms.txt, sitemap.xml, and computes a deterministic 0-100 Grade (A-F).",
+  "version": "1.0",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "dockerfile": "../Dockerfile",
+  "minMemoryMbytes": 128,
+  "maxMemoryMbytes": 256
+}
